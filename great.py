@@ -85,7 +85,7 @@ def recommend(title, cosine_sim=cosine_similarity):
     title = indices["title"]
     sim_score = list(enumerate(cosine_sim[title]))
 
-    return sim_score
+    return mergeSort(sim_score, 0, len(sim_score)-1)[0:9]
 
 
 print(cosine_similarity)
